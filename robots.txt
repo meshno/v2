@@ -1,0 +1,7 @@
+# MeshNO — MeshCore node configurator for the Nordics (NO for Norden)
+# https://meshno.github.io/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://meshno.github.io/sitemap.xml
